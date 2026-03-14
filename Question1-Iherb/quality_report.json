@@ -1,0 +1,19 @@
+{
+  "dataset": "iHerb Products",
+  "report_date": "2026-03-14T19:27:56.830946",
+  "total_records": 25284,
+  "quality_score_mean": 96.79871302009177,
+  "score_distribution": {
+    "excellent_90_100": 22135,
+    "good_80_89": 2277,
+    "fair_70_79": 696,
+    "poor_under_70": 176
+  },
+  "anomalies": {
+    "duplicate_item_ids": 1762,
+    "duplicate_urls": 1729,
+    "future_timestamps": 0,
+    "missing_critical": 1859,
+    "price_logic_errors": 1482
+  }
+}
